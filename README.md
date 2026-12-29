@@ -1,5 +1,5 @@
 # Spotify ML & ETL Pipeline (v2)
-
+**Live Demo:** https://spotify-ml-pipeline-v2-62b6uehhqtefxstjdmurbx.streamlit.app/
 End-to-end Spotify data ingestion, normalized PostgreSQL warehouse loading, artist-grouped ML training, FastAPI inference, and a Streamlit dashboard with automatic local-artifact fallback.
 
 ## Project Structure
