@@ -1,0 +1,15 @@
+# Data & large model artifacts
+data/raw/*.csv
+data/raw/latest_manifest.json
+data/processed/*.parquet
+data/processed/*.csv
+artifacts/*.joblib
+artifacts/*.npy
+
+# Python & IDE
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.vscode/
